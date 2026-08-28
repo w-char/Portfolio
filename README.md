@@ -80,7 +80,7 @@ From the technical aspect of the project, I learned a lot about data preparation
 
 **Languages:** R, SQL, Python  
 **Machine Learning:** Gradient Boosted Model, Random Forest, Causal Forest, Logistic Regression  
-**Tools:** RStudio, Git, GitHub  
+**Tools:** RStudio, Git, GitHub, Power BI  
 
 ---
 
